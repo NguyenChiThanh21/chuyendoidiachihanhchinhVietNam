@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+/* Nền mờ */
+.background-blur {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  filter: blur(1px);
+  z-index: -1;
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* Căn giữa container */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Hộp giao diện */
+.container {
+  width: 90%;
+  max-width: 600px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+select, input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.result {
+  margin-top: 20px;
+  background: #e0ffe0;
+  padding: 10px;
+  border-radius: 5px;
+  
+}
+#moTaTinh {
+  background: #fffbe6;
+  border-left: 5px solid orange;
+  font-style: italic;
+  padding: 10px;
+  margin-top: 10px;
+}
+
